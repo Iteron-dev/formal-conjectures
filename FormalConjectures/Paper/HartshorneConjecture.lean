@@ -40,8 +40,7 @@ attribute [local instance] CategoryTheory.Types.instConcreteCategory Types.instF
 
 local instance (X : TopologicalSpace.Opens S) :
     ((Opens.grothendieckTopology S).over X).WEqualsLocallyBijective (Type u) :=
-  CategoryTheory.GrothendieckTopology.instWEqualsLocallyBijectiveTypeHomObjForget
-    ((Opens.grothendieckTopology S).over X)
+  inferInstance
 
 local instance (X : TopologicalSpace.Opens S) :
     ((Opens.grothendieckTopology S).over X).WEqualsLocallyBijective (AddCommGrpCat.{u}) :=

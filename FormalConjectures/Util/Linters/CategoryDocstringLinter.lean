@@ -17,6 +17,7 @@ module
 
 public import FormalConjectures.Util.Attributes.Basic
 public import Mathlib.Tactic.Lemma
+public import Mathlib.Tactic.Linter.DocString
 
 /-! # The Category Docstring Linter
 
